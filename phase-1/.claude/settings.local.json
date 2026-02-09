@@ -5,7 +5,9 @@
       "Bash(python -m pytest:*)",
       "Bash(python:*)",
       "Bash(git --version)",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "Bash(powershell.exe:*)",
+      "Bash(bash:*)"
     ]
   }
 }
