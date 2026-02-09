@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(python:*)",
+      "Bash(git --version)"
+    ]
+  }
+}
